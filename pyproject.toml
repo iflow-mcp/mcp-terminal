@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mcp-terminal"
+name = "iflow-mcp_mcp-terminal"
 version = "0.1.0"
 description = "MCP Terminal Server for controlling terminal operations"
 readme = "README.md"
